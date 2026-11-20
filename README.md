@@ -1,6 +1,6 @@
 # Muhammad Sulman — Portfolio
 
-A modern, responsive personal portfolio built with React and Tailwind CSS to showcase my skills, projects, services, and journey as a Frontend Developer.
+A modern and responsive personal portfolio built with **React.js, Vite, CSS3, and Framer Motion** to showcase my skills, projects, services, and journey as a Frontend Developer.
 
 🌐 **Live Portfolio:** [View Website](https://muhammadsulman.vercel.app/)
 
@@ -8,39 +8,65 @@ A modern, responsive personal portfolio built with React and Tailwind CSS to sho
 
 ## 📖 Overview
 
-This portfolio presents my work, skills, and experience as a Frontend Developer. It features a clean, responsive interface with reusable React components, smooth animations, and thoughtfully designed sections.
+This portfolio showcases my frontend development skills, projects, and services through a modern and interactive user interface.
 
-The website also shares my ongoing journey into backend development with Python, SQL, PostgreSQL, and Django.
+Built with reusable React components, custom CSS styling, and Framer Motion for smooth animations and transitions.
+
+It also highlights my ongoing journey into backend development with Python, SQL, PostgreSQL, and Django.
 
 ## ✨ Features
 
-- Responsive portfolio layout
-- Hero section with introduction and social links
-- About Me section
-- Skills and technology toolkit
-- Selected projects showcase
-- Frontend development services
-- Testimonials section
-- Contact section with message form
-- CV request option
-- Smooth animations with Framer Motion
-- Toast notifications with React Hot Toast
-- Lucide icons
-- Reusable React components
-- Tailwind CSS v4 styling
+- Responsive Portfolio Design
+- Modern Hero Section
+- About Me Section
+- Skills and Technologies Showcase
+- Selected Projects Gallery
+- Frontend Development Services
+- Testimonials Section
+- Contact Form Integration
+- CV Request Option
+- Smooth Animations with Framer Motion
+- Toast Notifications
+- Lucide Icons
+- Reusable React Components
+- Custom CSS Styling
+- Mobile-Friendly Layout
+- Clean and Maintainable Code
 
 ## 🛠️ Tech Stack
 
-- React
-- Vite
-- Tailwind CSS v4
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+
+### Animation & UI
 - Framer Motion
 - Lucide React
 - React Hot Toast
 
+### Development Tools
+- Vite
+- VS Code
+- Git
+- GitHub
+
 ## 🚀 Run Locally
 
-Clone the repository and install the dependencies:
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd portfolio
+```
+
+Install dependencies:
 
 ```bash
 npm install
@@ -54,31 +80,36 @@ npm run dev
 
 ## 🏗️ Production Build
 
+Create a production build:
+
 ```bash
 npm run build
+```
+
+Preview the production build:
+
+```bash
 npm run preview
 ```
 
 ## 🌐 Deployment
 
-This portfolio is deployed on **Vercel**.
+This portfolio is deployed using **Vercel**.
 
-```text
-https://muhammadsulman.vercel.app/
-```
+🔗 **Live Website:** [https://muhammadsulman.vercel.app/](https://muhammadsulman.vercel.app/)
 
 ## 👨‍💻 About Me
 
-I'm **Muhammad Sulman**, a BSIT student and Frontend Developer who enjoys building modern, responsive, and user-friendly web experiences.
+I'm **Muhammad Sulman**, a BSIT student and Frontend Developer passionate about creating modern, responsive, and user-friendly web experiences.
 
-My current focus is frontend development, and I'm expanding my backend skills with Python, SQL, PostgreSQL, and Django.
+My primary focus is frontend development, and I'm currently expanding my backend development skills with Python, SQL, PostgreSQL, and Django.
 
 ## 📬 Contact
 
 - **Email:** [muhammadsulmanofficial99@gmail.com](mailto:muhammadsulmanofficial99@gmail.com)
 - **GitHub:** [muhammadsulmanofficial](https://github.com/muhammadsulmanofficial)
-
+- **LinkedIn:** [Muhammad Sulman](https://www.linkedin.com/in/muhammad-sulman-9b27983b2)
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ If you like this project, don't forget to give it a star!
