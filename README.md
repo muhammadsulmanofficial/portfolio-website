@@ -63,10 +63,8 @@ npm run preview
 
 This portfolio is deployed on **Vercel**.
 
-Replace the placeholder link below with your deployed website URL:
-
 ```text
-https://your-project.vercel.app
+https://muhammadsulman.vercel.app/
 ```
 
 ## 👨‍💻 About Me
