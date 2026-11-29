@@ -2,7 +2,7 @@
 
 A modern, responsive personal portfolio built with React and Tailwind CSS to showcase my skills, projects, services, and journey as a Frontend Developer.
 
-🌐 **Live Portfolio:** [View Website](https://your-project.vercel.app)
+🌐 **Live Portfolio:** [View Website](https://muhammadsulman.vercel.app/)
 
 ---
 
